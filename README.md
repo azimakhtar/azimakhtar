@@ -9,5 +9,5 @@ Side projects, experiments and things in progress.
 
 | Project | What it is |
 |---|---|
-| [Neuralis](https://neuralis.uk) | AI intelligence platform for real-world data: finds routines, links related activity and flags what doesn't fit. |
+| [Neuralis](https://neuralis.uk) | AI intelligence platform for vehicle and camera data. **Proactive:** learns routines, spots vehicles travelling together to find likely accomplices, and flags patterns that point to trouble, like a possible drive-by, before it happens. **Reactive:** traces who was involved after an incident. |
 | [MHI-AC-Ctrl-ESPHome-Failsafe](https://github.com/azimakhtar/MHI-AC-Ctrl-ESPHome-Failsafe) | ESPHome failsafe add-on: switches the device off safely after a long connection loss. *Work in progress.* |
