@@ -9,5 +9,5 @@ Side projects, experiments and things in progress.
 
 | Project | What it is |
 |---|---|
-| [Neuralis](https://neuralis.uk) | AI platform for real-world data: ask in plain language and see the evidence behind each answer. |
+| [Neuralis](https://neuralis.uk) | AI intelligence platform for real-world data: finds routines, links related activity and flags what doesn't fit. |
 | [MHI-AC-Ctrl-ESPHome-Failsafe](https://github.com/azimakhtar/MHI-AC-Ctrl-ESPHome-Failsafe) | ESPHome failsafe add-on: switches the device off safely after a long connection loss. *Work in progress.* |
