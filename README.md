@@ -1,8 +1,7 @@
 ## Hi, I'm Azim 👋
 
-**Product Lead · AI · Platforms** — based in Dubai.
-
-10+ years taking digital products and platforms from idea to launch, for brands like O2, Virgin Media and BT. These days I build AI products: AI agents, LLM workflows and computer vision.
+Product · AI · Dubai.  
+Side projects, experiments and things in progress.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-azim--akhtar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azim-akhtar/)
 
