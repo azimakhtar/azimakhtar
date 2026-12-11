@@ -1,6 +1,6 @@
 ## Hi, I'm Azim 👋
 
-Product · AI · Dubai.  
+Product · AI · From England 🏴󠁧󠁢󠁥󠁮󠁧󠁿, based in Dubai.  
 Side projects, experiments and things in progress.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-azim--akhtar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azim-akhtar/)
